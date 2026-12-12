@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Restart required to install updates (we moved one icon): "
-    "I waited until you had 40 unsaved tabs, a 9-minute deadline, "
-    "and screen-share on. [Restart now] [Restart mid-sentence in 10 minutes]"
+    "Restart required to finish updates (we moved one icon): "
+    "I waited for 40 unsaved tabs, a 9-minute deadline, and screen-share. "
+    "[Restart now] [Restart mid-sentence in 10 minutes]"
 )
 
 
